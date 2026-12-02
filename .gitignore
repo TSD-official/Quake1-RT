@@ -1,0 +1,124 @@
+# CMake / Ninja build trees (x64, ARM64 and ARM64EC)
+build/
+build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+install_manifest.txt
+compile_commands.json
+CMakeUserPresets.json
+build.ninja
+.ninja_deps
+.ninja_log
+
+# Legacy Visual Studio and Make build directories
+[Dd]ebug*/
+[Rr]elease*/
+RelWithDebInfo/
+MinSizeRel/
+
+# Compiler / linker intermediates and debug symbols
+*.o
+*.obj
+*.pch
+*.gch
+*.pdb
+*.idb
+*.ilk
+*.exp
+*.res
+*.tlog
+
+# RTQuake executables emitted into the repository root
+# Bundled SDK libraries, DLLs and legacy tools remain versionable.
+/rtquake.exe
+/rtquake-*.exe
+
+# IDE state and generated Visual Studio files
+.vs/
+.idea/
+*.suo
+*.user
+*.ncb
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.VC.opendb
+*.aps
+*.plg
+*.opt
+
+# Logs, crash reports and test summaries
+*.log
+*.log.*
+*.dmp
+/rtquake_crash.txt
+/rtquake_error.txt
+/fulltest.txt
+/mapbatch.txt
+/*/rt/report.txt
+
+# Game data: id Software's (the code is GPL, the data is not) and the soundtrack's
+# owners'.  Never committed: everyone brings their own copy of Quake
+/id1/
+*.pak
+/*/music/
+
+# Per-game settings and saved games (keep shared configs)
+/*/config.cfg
+/*/__config.cfg
+*.sav
+quake.vcr
+
+# Automatically named screenshots and test captures
+/*/quake[0-9][0-9].pcx
+/*/rtquake[0-9][0-9][0-9].png
+/mg3/shot.png
+/mg3/b_*.png
+/mg3/batch_*.png
+/mg3/final_*.png
+/mg3/rt_tests/
+
+# Editor backups and operating system metadata
+*~
+*.swp
+*.swo
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+/Quake/WinQuake/build/
+/Quake/WinQuake/build*/
+
+# macOS build (Apple silicon): the executable emitted into the repository root
+/rtquake-mac
+
+# Optional parts that are kept outside this repository (the neural rendering providers
+# of rt_nr) and other people's files they work with.  They may be laid over the tree
+# for a local build; none of it is ever committed here.
+/Quake/WinQuake/ngx/
+/Quake/WinQuake/amd/
+/Quake/WinQuake/mac/nrd/
+/Quake/WinQuake/mac/extras.sh
+/Quake/WinQuake/mac/prepare_weights.sh
+/Quake/WinQuake/cmake/extras.cmake
+/Quake/WinQuake/cmake/nvidia_ngx.cmake
+/Quake/WinQuake/RTQUAKE-*.md
+/rundlss5*
+/rtquake_*.dll
+/rtquake-nr
+/rtquake-nr.cmd
+/mlx-swift_Cmlx.bundle/
+/nr_settings.json
+/neuralhub.ini
+/winmm.dll
+/winmm.dll.*
+/backup-before-nr/
+/mg3/dlss5*.png
+nvngx*.dll
+*.safetensors
+*.dlssmodel
